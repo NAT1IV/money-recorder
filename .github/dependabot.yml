@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      test-tooling:
+        patterns:
+          - "@playwright/*"
+          - "@testing-library/*"
+          - "vitest"
+          - "jsdom"
+          - "eslint*"
+          - "typescript"
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
