@@ -9,4 +9,5 @@ export type InvoiceRecord = {
 
 export type InvoiceProvider = {
   preview(): InvoiceRecord[];
+  sync(): Promise<InvoiceRecord[]>;
 };

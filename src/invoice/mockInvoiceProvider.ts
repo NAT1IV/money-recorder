@@ -20,5 +20,8 @@ export const mockInvoiceProvider: InvoiceProvider = {
         carrierType: "mobile-barcode"
       }
     ];
+  },
+  async sync() {
+    return this.preview();
   }
 };

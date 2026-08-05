@@ -1,4 +1,4 @@
-name: Phase 1 CI
+name: App Security CI
 
 on:
   pull_request:
@@ -32,6 +32,12 @@ jobs:
 
       - name: Security audit
         run: npm audit --audit-level=high
+
+      - name: Project security checks
+        run: npm run check:security
+
+      - name: Secret scan
+        run: npm run check:secrets
 
       - name: Lint
         run: npm run lint

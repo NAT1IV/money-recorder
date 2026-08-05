@@ -37,5 +37,13 @@ export default [
         ...globals.serviceworker
       }
     }
+  },
+  {
+    files: ["scripts/**/*.mjs"],
+    languageOptions: {
+      globals: {
+        ...globals.node
+      }
+    }
   }
 ];
